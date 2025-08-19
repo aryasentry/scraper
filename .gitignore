@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite
+
+# Environments
+.venv/
+.env
+
+# Logs
+logs/
+*.log
+
+# Test cache
+.pytest_cache/
+
+# Selenium drivers cache
+.cache/
